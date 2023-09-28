@@ -1,0 +1,1 @@
+Welcome to the contents page of Kitchen Chaos. This wiki will showcase my understanding of each line of code throughout each commit.
